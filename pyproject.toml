@@ -1,7 +1,7 @@
 [project]
 name = "cronix"
 version = "0.1.0"
-description = "A CLI that converts human‑readable schedule descriptions (e.g., "every weekday at 9 am") into cron expressions, for ops engineers."
+description = "A CLI that converts human‑readable schedule descriptions (e.g., \"every weekday at 9 am\") into cron expressions, for ops engineers."
 requires-python = ">=3.11"
 license = { text = "MIT" }
 dependencies = []
